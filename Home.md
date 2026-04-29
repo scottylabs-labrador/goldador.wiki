@@ -37,7 +37,9 @@ Here is a list of permissions you will receive as a **Labrador member**:
 <details>
 <summary><h2>Join or create a team (you must choose one!)</h2></summary>
 
-Follow the [team schema documentation](https://github.com/scottylabs-labrador/governance/blob/main/docs/schemas/team.md) if you are a team lead seeking to register your team. Otherwise, add yourself as a member to the team you want to join in the `teams/` directory.
+Follow the [team schema documentation](https://github.com/scottylabs-labrador/governance/blob/main/docs/schemas/team.md) if you are a team lead seeking to register your team. 
+
+Otherwise, add yourself as a member to the team you want to join in the `teams/` directory.
 
 ### Permissions
 
