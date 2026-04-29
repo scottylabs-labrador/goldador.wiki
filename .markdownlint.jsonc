@@ -8,6 +8,10 @@
   },
   // Disable line length check
   "MD013": false,
+  // Collapsible wiki sections (<details>/<summary>)
+  "MD033": {
+    "allowed_elements": ["details", "summary"]
+  },
   // Allows duplicate headings in different sections but flags duplicates at the same level.
   "MD024": {
     "siblings_only": true

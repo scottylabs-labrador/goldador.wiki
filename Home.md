@@ -1,6 +1,9 @@
 Welcome to the Governance Wiki! This wiki helps members of the Labrador committee of the ScottyLabs organizations obtain the permissions they need to work in the Labrador organization. Please follow the guide closely and
 don't skip any steps.
 
+<details>
+<summary>Setup</summary>
+
 ## Setup
 
 1. [Fork](https://github.com/scottylabs-labrador/governance/fork) this repository.
@@ -16,6 +19,11 @@ don't skip any steps.
 
    - See [VSCode Extensions documentation](https://code.visualstudio.com/docs/configure/extensions/extension-marketplace#_recommended-extensions) for more details.
 
+</details>
+
+<details>
+<summary>Register yourself as a member</summary>
+
 ## Register yourself as a member
 
 Follow the [member schema documentation](https://github.com/scottylabs-labrador/governance/blob/main/docs/schemas/member.md)
@@ -28,6 +36,11 @@ Here is a list of permissions you will receive as a **Labrador member**:
 - Contributor of [ScottyLabs Google Drive](https://drive.google.com/drive/folders/0AGTPPYnbmAAzUk9PVA)
 
 - Member of [ScottyLabs Labrador GitHub organization](https://github.com/scottylabs-labrador)
+
+</details>
+
+<details>
+<summary>Join or create a team</summary>
 
 ## Join or create a team
 
@@ -45,10 +58,20 @@ Here is a list of permissions you will receive as a **Labrador project team lead
 
 - Access to all project environment variables in [ScottyLabs Labrador secrets storage](https://github.com/scottylabs-labrador/wiki/wiki/Secret-Storage)
 
+</details>
+
+<details>
+<summary>Submit a PR</summary>
+
 ## Submit a PR
 
 Commit your changes, push to your fork,
 and open a PR to the `main` branch of this repository.
+
+</details>
+
+<details>
+<summary>PR Review Process</summary>
 
 ## PR Review Process
 
@@ -89,3 +112,5 @@ All PRs will be squash merged to maintain a clean and readable commit history. E
 
 **Note**: The pull request number (e.g. (#123)) will be automatically appended to the title when your PR is squash merged by the reviewer.
 You don’t need to literally include (#PR) in your PR title...
+
+</details>
