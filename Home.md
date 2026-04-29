@@ -2,9 +2,7 @@ Welcome to the Governance Wiki! This wiki helps members of the Labrador committe
 don't skip any steps.
 
 <details>
-<summary>Setup</summary>
-
-## Setup
+<summary><h2>Setup</h2></summary>
 
 1. [Fork](https://github.com/scottylabs-labrador/governance/fork) this repository.
 
@@ -22,9 +20,7 @@ don't skip any steps.
 </details>
 
 <details>
-<summary>Register yourself as a member</summary>
-
-## Register yourself as a member
+<summary><h2>Register yourself as a member</h2></summary>
 
 Follow the [member schema documentation](https://github.com/scottylabs-labrador/governance/blob/main/docs/schemas/member.md)
 to register yourself as a member.
@@ -40,9 +36,7 @@ Here is a list of permissions you will receive as a **Labrador member**:
 </details>
 
 <details>
-<summary>Join or create a team</summary>
-
-## Join or create a team
+<summary><h2>Join or create a team</h2></summary>
 
 Follow the [team schema documentation](https://github.com/scottylabs-labrador/governance/blob/main/docs/schemas/team.md) if you are a team lead seeking to register your team. Otherwise, add yourself as a member to the team you want to join in the `teams/` directory.
 
@@ -61,9 +55,7 @@ Here is a list of permissions you will receive as a **Labrador project team lead
 </details>
 
 <details>
-<summary>Submit a PR</summary>
-
-## Submit a PR
+<summary><h2>Submit a PR</h2></summary>
 
 Commit your changes, push to your fork,
 and open a PR to the `main` branch of this repository.
@@ -71,9 +63,7 @@ and open a PR to the `main` branch of this repository.
 </details>
 
 <details>
-<summary>PR Review Process</summary>
-
-## PR Review Process
+<summary><h2>PR Review Process</h2></summary>
 
 ### Request Reviewers
 
