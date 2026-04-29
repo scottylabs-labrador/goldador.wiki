@@ -1,0 +1,7 @@
+{
+  // MD041/first-line-heading/first-line-h1
+  // GitHub wiki already has a top-level heading
+  "MD041": false,
+  // MD013/line-length
+  "MD013": false
+}
