@@ -2,7 +2,8 @@ Welcome to the Governance Wiki! This wiki helps members of the Labrador committe
 
 <details>
 <summary><h2>Prerequisites</h2></summary>
-Create a [Keycloak account](https://idp.scottylabs.org/realms/labrador/account/account-security/linked-accounts) and link it to your GitHub account and Slack account.
+Create a <a href="https://idp.scottylabs.org/realms/labrador/account/account-security/linked-accounts">Keycloak account</a>
+and link it to your GitHub account and Slack account.
 </details>
 
 <details>
