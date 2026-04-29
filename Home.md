@@ -25,7 +25,7 @@ and link it to your GitHub account and Slack account.
 </details>
 
 <details>
-<summary><h2>Register yourself as a member</h2></summary>
+<summary><h2>Register as a Member</h2></summary>
 
 Follow the [member schema documentation](https://github.com/scottylabs-labrador/governance/blob/main/docs/schemas/member.md)
 to register yourself as a member.
@@ -41,7 +41,7 @@ Here is a list of permissions you will receive as a **Labrador member**:
 </details>
 
 <details>
-<summary><h2>Join or create a team (you must choose one!)</h2></summary>
+<summary><h2>Join or Create a Team (you must choose one!)</h2></summary>
 
 Follow the [team schema documentation](https://github.com/scottylabs-labrador/governance/blob/main/docs/schemas/team.md) if you are a team lead seeking to register your team.
 
