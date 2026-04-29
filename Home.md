@@ -1,6 +1,13 @@
 Welcome to the Governance Wiki! This wiki helps members of the Labrador committee of the ScottyLabs organizations obtain the permissions they need to work in the Labrador organization.
 
 <details>
+<summary><h2>Prerequisites</h2></summary>
+Create a [Keycloak account](
+   https://idp.scottylabs.org/realms/labrador/account/account-security/linked-accounts
+) and link it to your GitHub account and Slack account.
+</details>
+
+<details>
 <summary><h2>Setup</h2></summary>
 
 1. [Fork](https://github.com/scottylabs-labrador/governance/fork) this repository.
@@ -37,7 +44,7 @@ Here is a list of permissions you will receive as a **Labrador member**:
 <details>
 <summary><h2>Join or create a team (you must choose one!)</h2></summary>
 
-Follow the [team schema documentation](https://github.com/scottylabs-labrador/governance/blob/main/docs/schemas/team.md) if you are a team lead seeking to register your team. 
+Follow the [team schema documentation](https://github.com/scottylabs-labrador/governance/blob/main/docs/schemas/team.md) if you are a team lead seeking to register your team.
 
 Otherwise, add yourself as a member to the team you want to join in the `teams/` directory.
 
