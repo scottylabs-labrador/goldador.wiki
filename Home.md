@@ -45,9 +45,10 @@ Here is a list of permissions you will receive as a **Labrador project team lead
 
 - Access to all project environment variables in [ScottyLabs Labrador secrets storage](https://github.com/scottylabs-labrador/wiki/wiki/Secret-Storage)
 
-## Making a PR
+## Submit a PR
 
-Submit a pull request to the `main` branch of this repository.
+Commit your changes, push to your fork,
+and open a PR to the `main` branch of this repository.
 
 ## PR Review Process
 
