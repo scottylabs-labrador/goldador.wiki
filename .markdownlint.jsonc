@@ -2,6 +2,22 @@
   // MD041/first-line-heading/first-line-h1
   // GitHub wiki already has a top-level heading
   "MD041": false,
-  // MD013/line-length
-  "MD013": false
+  // Use dashes for lists
+  "MD004": {
+    "style": "dash"
+  },
+  // Disable line length check
+  "MD013": false,
+  // Allows duplicate headings in different sections but flags duplicates at the same level.
+  "MD024": {
+    "siblings_only": true
+  },
+  // Use asterisk for emphasis style
+  "MD049": {
+    "style": "underscore"
+  },
+  // Use asterisk for strong style
+  "MD050": {
+    "style": "asterisk"
+  }
 }
