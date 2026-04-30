@@ -4,12 +4,12 @@ Welcome to the Governance Wiki! This wiki helps members of the Labrador committe
 <summary><h2>Prerequisites</h2></summary>
 Create a <a href="https://idp.scottylabs.org/realms/labrador/account/account-security/linked-accounts">Keycloak account</a>
 and link it to your GitHub account and Slack account.
+
+Make sure you have access to make a PR within this repo (without forking)
 </details>
 
 <details>
 <summary><h2>Setup</h2></summary>
-
-1. [Fork](https://github.com/scottylabs-labrador/governance/fork) this repository.
 
 1. Clone the forked repository to your local machine. Follow the [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) for more details.
 
