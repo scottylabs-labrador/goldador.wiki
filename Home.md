@@ -1,114 +1,155 @@
-Welcome to the Governance Wiki! This wiki helps members of the Labrador committee of the ScottyLabs organizations obtain the permissions they need to work in the Labrador organization.
+Welcome to the Goldador Wiki. This page explains how to register or update your
+Labrador membership record, what checks your pull request needs to pass, and how
+the review process works.
+
+For a role-by-role explanation of the access you receive, see the
+[Goldador permission guide](https://scottylabs-labrador.github.io/goldador/).
 
 <details>
 <summary><h2>Prerequisites</h2></summary>
 
-- Create a <a href="https://idp.scottylabs.org/realms/labrador/account/account-security/linked-accounts">Keycloak account</a>
-and link it to your GitHub account and Slack account.
+- Create a [Keycloak account](https://idp.scottylabs.org/realms/labrador/account/account-security/linked-accounts).
 
-- Make sure you have access to make a PR within this repo (without forking)
+- Link that Keycloak account to your GitHub account and Slack account.
+
+- Make sure you can open a pull request directly in the
+  [Goldador repository](https://github.com/scottylabs-labrador/goldador).
+
 </details>
 
 <details>
-<summary><h2>Setup</h2></summary>
+<summary><h2>Local Setup</h2></summary>
 
-1. Clone the forked repository to your local machine. Follow the [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) for more details.
+1. Clone the [Goldador repository](https://github.com/scottylabs-labrador/goldador)
+   to your local machine.
 
-1. Install the recommended extensions to auto-format the files.
+1. Install the recommended editor extensions so TOML files are formatted and
+   checked while you edit.
 
-   - Use the Command Palette (Command+Shift+P) and search for "Extensions: Show Recommended Extensions" to show the recommended extensions.
+   - In VS Code or Cursor, open the Command Palette and run
+     `Extensions: Show Recommended Extensions`.
 
-   - See the "Installing recommended extensions" section in [this article](https://dev.to/askrishnapravin/recommend-vs-code-extensions-to-your-future-teammates-4gkb) for a
-   GIF showing how to install recommended extensions.
-
-   - See [VSCode Extensions documentation](https://code.visualstudio.com/docs/configure/extensions/extension-marketplace#_recommended-extensions) for more details.
+   - Install the recommended extensions shown for this repository.
 
 </details>
 
 <details>
 <summary><h2>Register as a Member</h2></summary>
 
-Follow the [member schema documentation](https://github.com/scottylabs-labrador/governance/blob/main/docs/schemas/member.md)
-to register yourself as a member.
+1. Create a new TOML file in `members/`.
 
-### Permissions
+1. Name the file with your GitHub username, such as
+   `members/your-github-username.toml`.
 
-Here is a list of permissions you will receive as a **Labrador member**:
-
-- Contributor of [ScottyLabs Google Drive](https://drive.google.com/drive/folders/0AGTPPYnbmAAzUk9PVA)
-
-- Member of [ScottyLabs Labrador GitHub organization](https://github.com/scottylabs-labrador)
+1. Fill in the required member fields. Use the
+   [member schema documentation](https://github.com/scottylabs-labrador/goldador/blob/main/docs/schemas/member.md)
+   for the exact format.
 
 </details>
 
 <details>
-<summary><h2>Join or Create a Team (you must choose one!)</h2></summary>
+<summary><h2>Join or Create a Team</h2></summary>
 
-Follow the [team schema documentation](https://github.com/scottylabs-labrador/governance/blob/main/docs/schemas/team.md) if you are a team lead seeking to register your team.
+You must choose one team change per pull request.
 
-Otherwise, add yourself as a member to the team you want to join in the `teams/` directory.
+If you are joining an existing team:
 
-### Permissions
+1. Open that team's TOML file in `teams/`.
 
-Here is a list of permissions you will receive as a **Labrador project team member**:
+1. Add yourself to the current membership record.
 
-- Member of the corresponding Slack channel
+If you are creating or updating a team as a team lead:
 
-- Access to project's local environment variables in [ScottyLabs Labrador secrets storage](https://github.com/scottylabs-labrador/wiki/wiki/Secret-Storage)
+1. Create or edit the team's TOML file in `teams/`.
 
-Here is a list of permissions you will receive as a **Labrador project team lead**:
-
-- Access to all project environment variables in [ScottyLabs Labrador secrets storage](https://github.com/scottylabs-labrador/wiki/wiki/Secret-Storage)
-
-</details>
-
-<details>
-<summary><h2>Submit a PR</h2></summary>
-
-Commit your changes, push to your fork,
-and open a PR to the `main` branch of this repository.
+1. Follow the
+   [team schema documentation](https://github.com/scottylabs-labrador/goldador/blob/main/docs/schemas/team.md)
+   for the required fields and membership format.
 
 </details>
 
 <details>
-<summary><h2>PR Review Process</h2></summary>
+<summary><h2>Validation Checklist</h2></summary>
+
+Your pull request needs to pass these checks before it can be merged:
+
+- Member filenames must be valid GitHub usernames.
+
+- The `andrew-id` field must match a Keycloak user.
+
+- The Keycloak user must be linked to GitHub and Slack.
+
+- The linked GitHub username must match the member filename.
+
+- Every team lead must also be listed as a team member.
+
+- Every team member must already have a file in `members/`.
+
+- Every team repository must exist in the
+  [ScottyLabs-Labrador GitHub organization](https://github.com/ScottyLabs-Labrador).
+
+- A pull request adding a new member must be submitted by that member.
+
+- When adding a new team, all team members must already exist in `members/`,
+  and the team creator must be a lead in the newest membership record.
+
+- A membership or team registration pull request may change only one file in
+  `members/` or `teams/`.
+
+- TOML formatting and schema checks must pass.
+
+See the
+[Validator README](https://github.com/scottylabs-labrador/goldador/tree/main/meta/validator)
+for more detail on the checks and how to run local validation.
+
+</details>
+
+<details>
+<summary><h2>Submit a Pull Request</h2></summary>
+
+1. Commit your changes.
+
+1. Push your branch.
+
+1. Open a pull request to the `main` branch of
+   [Goldador](https://github.com/scottylabs-labrador/goldador).
+
+</details>
+
+<details>
+<summary><h2>Review Process</h2></summary>
 
 ### Request Reviewers
 
-Reviewers will be automatically be requested according to
-[CODEOWNERS file](https://github.com/scottylabs-labrador/governance/blob/main/.github/CODEOWNERS).
+Reviewers are requested automatically from the
+[CODEOWNERS file](https://github.com/scottylabs-labrador/goldador/blob/main/.github/CODEOWNERS).
 
 ### CI Checks
 
-A reviewer will approve the CI checks to run after verifying that the PR contains no malicious code.
-All the CI checks need to pass before the PR can be merged. See
-[Validator README](https://github.com/scottylabs-labrador/governance/tree/main/meta/validator) for more details
-on how to run some of the validations locally to speed up the review process.
+A reviewer will approve CI to run after checking that the pull request contains
+only the expected registration changes. All required checks must pass before the
+pull request can be merged.
 
-### Draft PR
+### Draft Pull Requests
 
-The reviewer will convert the PR to a [draft PR](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests)
-if it is not ready to be merged. The reviewer might also leave comments outlining required changes.
-It is the member’s responsibility to address and resolve these comments before the PR can proceed.
+If the pull request is not ready, a reviewer may convert it to a
+[draft pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
+or leave comments with requested changes.
 
-It is the responsibility of the member to
-[mark the PR as ready for review](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review) once they have high confidence that the all the CI checks will pass.
-Make sure that the branch is [update to date](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/keeping-your-pull-request-in-sync-with-the-base-branch#updating-your-pull-request-branch)
-when marking the PR as ready for review. The reviewer will squash-merge the PR once it is ready, so the member may either rebase their branch or merge the base branch into it.
+Address the comments, make sure the branch is
+[up to date](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/keeping-your-pull-request-in-sync-with-the-base-branch),
+and then
+[mark the pull request as ready for review](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/changing-the-stage-of-a-pull-request)
+when you are confident the checks will pass.
 
-Marking the PR as ready for review will notify the reviewers so the member
-don't have to ping them unless there is no response after a few days. This process may need to be repeated multiple times until the PR is ready to be merged.
+### Merging
 
-### PR Merging
+Ready pull requests are squash merged. Typical pull request titles look like:
 
-All PRs will be squash merged to maintain a clean and readable commit history. Examples of some typical commit messages:
+- `feat(member): add Yuxiang to leadership team`
+- `feat(team): update description of leadership team`
 
-- `feat(member): add Yuxiang to leadership team (#PR)`
-- `feat(team): update description of leadership team (#PR)`
-
-**Rationale**: a new member or new team joining ScottyLabs is a feature, not a chore!
-
-**Note**: The pull request number (e.g. (#123)) will be automatically appended to the title when your PR is squash merged by the reviewer.
-You don’t need to literally include (#PR) in your PR title...
+A new member or team registration is considered a feature because it changes who
+belongs to Labrador or how a Labrador team is represented.
 
 </details>
